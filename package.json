@@ -1,0 +1,11 @@
+{
+  "name": "sultan-home-bakes-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sultan Home Bakes responsive landing page built with semantic HTML5, modern CSS3, and agentic workflow tooling.",
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "python -m http.server 8090"
+  }
+}

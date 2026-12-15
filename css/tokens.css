@@ -1,0 +1,62 @@
+:root {
+  /* Surfaces (60%) */
+  --color-bg: #ffffff;
+  --color-surface: #f4f5f7;
+  --color-surface-warm: #fff3e3;
+  --color-surface-cream: #fcf8f3;
+  --color-overlay: rgba(58, 58, 58, 0.72);
+  --color-glass: rgba(255, 255, 255, 0.78);
+
+  /* Text & Borders (30%) */
+  --color-text: #333333;
+  --color-text-card: #3a3a3a;
+  --color-text-strong: #000000;
+  --color-text-muted: #666666;
+  --color-text-subtle: #6e6e6e;
+  --color-text-inverse: #ffffff;
+  --color-border: #d9d9d9;
+  --color-border-footer: rgba(0, 0, 0, 0.17);
+
+  /* Brand Accent (10%) */
+  --color-accent: #8a661b;
+  --color-accent-bright: #b88e2f;
+  --color-accent-hover: #6e5013;
+  --color-accent-soft: rgba(184, 142, 47, 0.14);
+
+  /* Status Badges */
+  --color-badge-sale: #b83b3b;
+  --color-badge-new: #117869;
+
+  /* Typography */
+  --font-brand: 'Montserrat', system-ui, -apple-system, sans-serif;
+  --font-display: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-body: 'Poppins', system-ui, -apple-system, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.75rem, 1.45rem + 1.4vw, 2.5rem);
+  --text-hero: clamp(2rem, 1.45rem + 2.4vw, 3.25rem);
+
+  /* Spacing & Layout */
+  --container-max: 1236px;
+  --gutter: clamp(1rem, 4vw, 3.375rem);
+  --section-py: clamp(3rem, 5vw, 4.5rem);
+  --header-height: 6.25rem;
+
+  /* Radii & Shadows */
+  --radius-none: 0px;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.625rem;
+  --radius-pill: 9999px;
+  --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.08);
+  --shadow-card: 0 8px 24px rgba(58, 58, 58, 0.08);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+}

@@ -1,0 +1,48 @@
+{
+  "session-context": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./hooks/session-start.mjs",
+        "timeout": 10
+      }
+    ]
+  },
+  "env-and-lock-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ../.claude/hooks/pre-tool-guard.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "auto-format": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ../.claude/hooks/post-tool-format.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "site-quality-gate": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ../.claude/hooks/stop-lint-build.mjs",
+        "timeout": 20
+      }
+    ]
+  }
+}

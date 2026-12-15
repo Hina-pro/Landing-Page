@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Sultan Home Bakes — Handcrafted custom cakes, festive dessert boxes, fudge brownies, and fresh homemade pizza baked to order.">
+  <title>Sultan Home Bakes — Custom Cakes &amp; Artisan Treats</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/logo-sultan.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Sultan Home Bakes home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/images/logo-sultan.jpg" alt="" width="48" height="48">
+        </span>
+        <span class="brand-name">Sultan <span class="brand-sub">Home Bakes</span></span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#specialties">Specialties</a></li>
+          <li><a class="nav-link" href="#creations">Creations</a></li>
+          <li><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          <li><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary nav-cta" href="#order">Order Custom Cake</a>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+          aria-controls="primary-nav" id="menu-toggle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Landing Section -->
+    <section class="hero hero--landing" aria-labelledby="hero-title">
+      <div class="hero-container hero-split">
+        <div class="hero-showcase reveal">
+          <img src="assets/images/IMG_20261205_194049.jpg"
+            alt="Sultan Home Bakes two-tier white ribbed Nikah celebration cake with fresh peach and cream roses"
+            width="800" height="1000" fetchpriority="high">
+        </div>
+
+        <div class="hero-card reveal">
+          <p class="hero-eyebrow">Freshly Baked To Order</p>
+          <h1 class="hero-title" id="hero-title">Homemade Cakes &amp; Bakery Items</h1>
+          <p class="hero-copy">From tiered Nikah and birthday centerpieces to rich fudge brownies, Ramzan platters, and
+            homemade pizza, cookies, Chikenbread, Paratharoll, fresh in our home kitchen.</p>
+          <div class="hero-cta-group">
+            <a class="btn btn--primary hero-cta" href="#order">BOOK YOUR ORDER</a>
+            <a class="btn btn--outline hero-secondary" href="#creations">Explore Creations</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse Our Specialties -->
+    <section class="section range-section" id="specialties" aria-labelledby="range-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="range-heading">Our Specialties</h2>
+          <p class="section-subtitle">Crafted with rich ingredients, custom themes, and warm homemade care.</p>
+        </header>
+
+        <div class="range-grid">
+          <a class="range-card reveal" href="#creations">
+            <div class="range-media">
+              <img src="assets/images/IMG_20261205_194235.jpg" alt="Custom princess and gold butterfly birthday cake"
+                width="381" height="480" loading="lazy">
+            </div>
+            <h3 class="range-label">Custom Cakes</h3>
+          </a>
+
+          <a class="range-card reveal" href="#creations">
+            <div class="range-media">
+              <img src="assets/images/IMG_20261205_194118.jpg"
+                alt="Ramzan Mubarak gift platter with fudge brownies, stuffed dates, and puff pastry" width="381"
+                height="480" loading="lazy">
+            </div>
+            <h3 class="range-label">Festive Platters</h3>
+          </a>
+
+          <a class="range-card reveal" href="#creations">
+            <div class="range-media">
+              <img src="assets/images/pizza.PNG"
+                alt="Fresh homemade pizza with melted mozzarella and savory garden toppings" width="381" height="480"
+                loading="lazy">
+            </div>
+            <h3 class="range-label">Homemade Pizza</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Creations Showcase -->
+    <section class="section products-section" id="creations" aria-labelledby="products-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="products-heading">Signature Creations</h2>
+          <p class="section-subtitle">Tap any creation to request a custom size, flavor, or personalized topper.</p>
+        </header>
+
+        <div class="products-grid" id="products-grid">
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/IMG_20261205_194049.jpg" alt="Two-tier white ribbed Nikah floral cake" width="285"
+                height="301" loading="lazy">
+              <span class="product-badge product-badge--new">Top</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Nikah Floral Tier</h3>
+              <p class="product-desc">Two-tier ribbed cream &amp; fresh roses</p>
+              <p class="product-tag">Weddings &amp; Nikah</p>
+            </div>
+            <div class="product-overlay">
+              <button class="btn btn--inverse" type="button" data-inquire="Nikah Floral Tier">Inquire Now</button>
+              <div class="product-actions">
+                <button class="overlay-action" type="button" data-action="Like" aria-pressed="false">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                  </svg>
+                  <span>Save Idea</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/IMG_20261205_194018.jpg"
+                alt="Pastel pink doll and bow birthday cake with star toppers" width="285" height="301" loading="lazy">
+              <span class="product-badge product-badge--sale">Custom</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Pink Ribbon Doll</h3>
+              <p class="product-desc">Pastel frosting with fondant bow</p>
+              <p class="product-tag">Kids Birthdays</p>
+            </div>
+            <div class="product-overlay">
+              <button class="btn btn--inverse" type="button" data-inquire="Pink Ribbon Doll">Inquire Now</button>
+              <div class="product-actions">
+                <button class="overlay-action" type="button" data-action="Like" aria-pressed="false">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                  </svg>
+                  <span>Save Idea</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/IMG_20261205_194153.jpg"
+                alt="White swirl birthday cake with gold spheres and pastel butterflies" width="285" height="301"
+                loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Butterfly Gold Swirl</h3>
+              <p class="product-desc">Whipped swirl with gold accents</p>
+              <p class="product-tag">Birthdays</p>
+            </div>
+            <div class="product-overlay">
+              <button class="btn btn--inverse" type="button" data-inquire="Butterfly Gold Swirl">Inquire Now</button>
+              <div class="product-actions">
+                <button class="overlay-action" type="button" data-action="Like" aria-pressed="false">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                  </svg>
+                  <span>Save Idea</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/IMG_20261205_194215.jpg"
+                alt="White rosette Chanel handbag theme cake with fondant lipstick" width="285" height="301"
+                loading="lazy">
+              <span class="product-badge product-badge--new">Theme</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Designer Handbag</h3>
+              <p class="product-desc">Hand-piped rosettes &amp; pearl handle</p>
+              <p class="product-tag">Luxury Theme</p>
+            </div>
+            <div class="product-overlay">
+              <button class="btn btn--inverse" type="button" data-inquire="Designer Handbag">Inquire Now</button>
+              <div class="product-actions">
+                <button class="overlay-action" type="button" data-action="Like" aria-pressed="false">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                  </svg>
+                  <span>Save Idea</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/IMG_20261205_194253.jpg"
+                alt="Purple floral rosette anniversary cake with gold topper" width="285" height="301" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Purple Rosette</h3>
+              <p class="product-desc">Lavender buttercream &amp; gold pearls</p>
+              <p class="product-tag">Anniversaries</p>
+            </div>
+            <div class="product-overlay">
+              <button class="btn btn--inverse" type="button" data-inquire="Purple Rosette">Inquire Now</button>
+              <div class="product-actions">
+                <button class="overlay-action" type="button" data-action="Like" aria-pressed="false">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                  </svg>
+                  <span>Save Idea</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/IMG_20261205_194309.jpg"
+                alt="Custom doctor graduation cake with fondant stethoscope and medical toppers" width="285"
+                height="301" loading="lazy">
+              <span class="product-badge product-badge--sale">Custom</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Doctor Celebration</h3>
+              <p class="product-desc">Bespoke fondant medical details</p>
+              <p class="product-tag">Graduations</p>
+            </div>
+            <div class="product-overlay">
+              <button class="btn btn--inverse" type="button" data-inquire="Doctor Celebration">Inquire Now</button>
+              <div class="product-actions">
+                <button class="overlay-action" type="button" data-action="Like" aria-pressed="false">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                  </svg>
+                  <span>Save Idea</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/IMG_20261205_194508.jpg"
+                alt="Nine-piece chocolate fudge brownie slab with Eid Mubarak topper" width="285" height="301"
+                loading="lazy">
+              <span class="product-badge product-badge--new">Festive</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Loaded Brownie Slab</h3>
+              <p class="product-desc">Rich chocolate squares &amp; wafers</p>
+              <p class="product-tag">Eid &amp; Gifting</p>
+            </div>
+            <div class="product-overlay">
+              <button class="btn btn--inverse" type="button" data-inquire="Loaded Brownie Slab">Inquire Now</button>
+              <div class="product-actions">
+                <button class="overlay-action" type="button" data-action="Like" aria-pressed="false">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                  </svg>
+                  <span>Save Idea</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/pizza.PNG" alt="Freshly baked homemade pizza with melted cheese and vegetables"
+                width="285" height="301" loading="lazy">
+              <span class="product-badge product-badge--new">Fresh</span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Homemade Pizza</h3>
+              <p class="product-desc">Golden crust &amp; generous toppings</p>
+              <p class="product-tag">Savory Bake</p>
+            </div>
+            <div class="product-overlay">
+              <button class="btn btn--inverse" type="button" data-inquire="Homemade Pizza">Inquire Now</button>
+              <div class="product-actions">
+                <button class="overlay-action" type="button" data-action="Like" aria-pressed="false">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <path
+                      d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                  </svg>
+                  <span>Save Idea</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="products-footer">
+          <a class="btn btn--outline" href="#gallery">See Full Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Occasion Highlights Carousel -->
+    <section class="inspirations-section" id="occasions" aria-labelledby="inspirations-heading">
+      <div class="inspirations-inner">
+        <div class="inspirations-copy reveal">
+          <h2 class="inspirations-title" id="inspirations-heading">Custom bakes for<br>every celebration</h2>
+          <p class="inspirations-text">Every cake and gift box is baked fresh to match your theme, colors, and milestone
+            moments.</p>
+          <a class="btn btn--primary" href="#order">Request Custom Design</a>
+        </div>
+
+        <div class="inspirations-carousel" aria-roledescription="carousel" aria-label="Celebration highlights">
+          <div class="carousel-stage">
+            <figure class="room-slide is-active" data-index="0">
+              <img src="assets/images/IMG_20261205_194434.jpg"
+                alt="Eid Mubarak chocolate cake and Oreo cupcake platter on gold mirror tray" width="404" height="582">
+              <figcaption class="room-caption">
+                <div class="room-caption-meta">
+                  <span>01</span>
+                  <span class="meta-line" aria-hidden="true"></span>
+                  <span>Eid &amp; Festive</span>
+                </div>
+                <p class="room-caption-title">Cupcake Platter</p>
+                <button class="room-caption-arrow" type="button" aria-label="Next celebration slide" data-next-slide>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </figcaption>
+            </figure>
+
+            <figure class="room-slide is-next" data-index="1">
+              <img src="assets/images/IMG_20261205_194452.jpg"
+                alt="Pink calendar bestie cake with fresh red roses and ribbon bows" width="372" height="486">
+              <figcaption class="room-caption">
+                <div class="room-caption-meta">
+                  <span>02</span>
+                  <span class="meta-line" aria-hidden="true"></span>
+                  <span>Bestie Birthday</span>
+                </div>
+                <p class="room-caption-title">Calendar Rose</p>
+                <button class="room-caption-arrow" type="button" aria-label="Next celebration slide" data-next-slide>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </figcaption>
+            </figure>
+
+            <figure class="room-slide" data-index="2">
+              <img src="assets/images/IMG_20261205_194118.jpg"
+                alt="Ramzan Mubarak gourmet gift box with brownies, stuffed dates, and puff pastry" width="372"
+                height="486">
+              <figcaption class="room-caption">
+                <div class="room-caption-meta">
+                  <span>03</span>
+                  <span class="meta-line" aria-hidden="true"></span>
+                  <span>Ramzan Special</span>
+                </div>
+                <p class="room-caption-title">Gourmet Gift Box</p>
+                <button class="room-caption-arrow" type="button" aria-label="Next celebration slide" data-next-slide>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </figcaption>
+            </figure>
+
+            <figure class="room-slide" data-index="3">
+              <img src="assets/images/IMG_20261205_194049.jpg" alt="Two-tier white Nikah cake with fresh roses"
+                width="372" height="486">
+              <figcaption class="room-caption">
+                <div class="room-caption-meta">
+                  <span>04</span>
+                  <span class="meta-line" aria-hidden="true"></span>
+                  <span>Nikah Event</span>
+                </div>
+                <p class="room-caption-title">Floral Two-Tier</p>
+                <button class="room-caption-arrow" type="button" aria-label="Next celebration slide" data-next-slide>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </figcaption>
+            </figure>
+          </div>
+
+          <button class="carousel-next-btn" type="button" id="carousel-next" aria-label="Next celebration highlight">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+
+          <div class="carousel-dots" role="tablist" aria-label="Choose highlight slide">
+            <button class="carousel-dot is-active" type="button" role="tab" aria-selected="true" aria-label="Slide 1"
+              data-slide="0"></button>
+            <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Slide 2"
+              data-slide="1"></button>
+            <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Slide 3"
+              data-slide="2"></button>
+            <button class="carousel-dot" type="button" role="tab" aria-selected="false" aria-label="Slide 4"
+              data-slide="3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section steps-section" id="how-it-works" aria-labelledby="steps-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="steps-heading">How Ordering Works</h2>
+          <p class="section-subtitle">Three simple steps from your event idea to a freshly baked centerpiece.</p>
+        </header>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-number">01</span>
+            <h3 class="step-title">Pick Your Style &amp; Flavor</h3>
+            <p class="step-copy">Choose a design from our creations or share your theme—chocolate fudge, vanilla bean, or red velvet.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-number">02</span>
+            <h3 class="step-title">Confirm Weight &amp; Date</h3>
+            <p class="step-copy">Send your event date and custom cake wording via our quick order form at least 48 hours ahead.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-number">03</span>
+            <h3 class="step-title">Baked Fresh &amp; Delivered</h3>
+            <p class="step-copy">Prepared in small batches in our home kitchen on the day of your celebration for pickup or doorstep delivery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Share / Gallery Mosaic -->
+    <section class="section share-section" id="gallery" aria-labelledby="share-heading">
+      <header class="section-header share-header">
+        <p class="share-eyebrow">Celebrate your moments with</p>
+        <h2 class="section-title share-title" id="share-heading">Sultan Home Bakes</h2>
+      </header>
+
+      <div class="share-mosaic">
+        <figure class="mosaic-item mosaic-item--1 reveal">
+          <img src="assets/images/IMG_20261205_194018.jpg" alt="Pastel pink bow birthday cake with doll topper"
+            width="274" height="382" loading="lazy">
+        </figure>
+        <figure class="mosaic-item mosaic-item--2 reveal">
+          <img src="assets/images/IMG_20261205_194434.jpg" alt="Eid Mubarak cake and Oreo cupcakes on gold tray"
+            width="451" height="312" loading="lazy">
+        </figure>
+        <figure class="mosaic-item mosaic-item--3 reveal">
+          <img src="assets/images/IMG_20261205_194452.jpg" alt="Pink calendar bestie cake with fresh red roses"
+            width="381" height="323" loading="lazy">
+        </figure>
+        <figure class="mosaic-item mosaic-item--4 reveal">
+          <img src="assets/images/IMG_20261205_194153.jpg" alt="White butterfly and gold spheres birthday cake"
+            width="344" height="242" loading="lazy">
+        </figure>
+        <figure class="mosaic-item mosaic-item--5 reveal">
+          <img src="assets/images/IMG_20261205_194049.jpg" alt="Two-tier white floral Nikah cake by Sultan Home Bakes"
+            width="295" height="392" loading="lazy">
+        </figure>
+        <figure class="mosaic-item mosaic-item--6 reveal">
+          <img src="assets/images/IMG_20261205_194118.jpg" alt="Ramzan Mubarak brownies and stuffed dates gift box"
+            width="290" height="348" loading="lazy">
+        </figure>
+        <figure class="mosaic-item mosaic-item--7 reveal">
+          <img src="assets/images/IMG_20261205_194235.jpg" alt="Purple princess gown cake with gold butterflies"
+            width="262" height="433" loading="lazy">
+        </figure>
+        <figure class="mosaic-item mosaic-item--8 reveal">
+          <img src="assets/images/IMG_20261205_194253.jpg" alt="Purple rosette happy anniversary cake" width="178"
+            height="242" loading="lazy">
+        </figure>
+        <figure class="mosaic-item mosaic-item--9 reveal">
+          <img src="assets/images/IMG_20261205_194508.jpg" alt="Loaded Eid Mubarak chocolate fudge brownie slab"
+            width="258" height="196" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Transparent Pricing -->
+    <section class="section pricing-section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="pricing-heading">Transparent Pricing</h2>
+          <p class="section-subtitle">Starting packages tailored to your guest count and custom decoration details.</p>
+        </header>
+
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <p class="pricing-tier">Classic Celebration</p>
+            <p class="pricing-amount">PKR 4,500 <span class="pricing-unit">/ 2 lbs</span></p>
+            <p class="pricing-desc">Ideal for intimate birthdays, anniversaries, and doctor graduation cakes.</p>
+            <ul class="pricing-features">
+              <li>Buttercream swirl or floral piping</li>
+              <li>Custom acrylic or fondant name topper</li>
+              <li>Choice of Belgian fudge or vanilla sponge</li>
+            </ul>
+            <button class="btn btn--outline pricing-cta" type="button" data-inquire="Classic Celebration (2 lbs)">Select Classic</button>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal">
+            <span class="pricing-badge">Most Popular</span>
+            <p class="pricing-tier">Signature Two-Tier</p>
+            <p class="pricing-amount">PKR 9,500 <span class="pricing-unit">/ 4+ lbs</span></p>
+            <p class="pricing-desc">Showpiece tiered cakes for Nikah ceremonies, engagements, and milestone parties.</p>
+            <ul class="pricing-features">
+              <li>Two-tier ribbed cream or theme fondant</li>
+              <li>Fresh seasonal roses &amp; gold accents</li>
+              <li>Custom event tag &amp; ribbon box</li>
+            </ul>
+            <button class="btn btn--primary pricing-cta" type="button" data-inquire="Signature Two-Tier (4+ lbs)">Book Two-Tier</button>
+          </article>
+
+          <article class="pricing-card reveal">
+            <p class="pricing-tier">Festive &amp; Pizza Boxes</p>
+            <p class="pricing-amount">PKR 3,800 <span class="pricing-unit">/ box</span></p>
+            <p class="pricing-desc">Crowd-pleasing Ramzan, Eid, and weekend sharing trays baked hot and fresh.</p>
+            <ul class="pricing-features">
+              <li>9-piece loaded fudge brownie slab or platter</li>
+              <li>Stuffed gourmet dates &amp; Oreo cupcakes</li>
+              <li>Add-on homemade cheesy vegetable pizza</li>
+            </ul>
+            <button class="btn btn--outline pricing-cta" type="button" data-inquire="Festive &amp; Pizza Box">Order Box</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title" id="testimonials-heading">Loved By Families</h2>
+          <p class="section-subtitle">Real celebrations crafted with homemade warmth and attention to detail.</p>
+        </header>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-quote">&ldquo;The two-tier Qabool Hai Nikah cake looked even better in person than our mood board—soft sponge, balanced sweetness, and fresh roses.&rdquo;</p>
+            <footer class="testimonial-author">
+              <strong>Hira &amp; Saad</strong>
+              <span>Nikah Celebration</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-quote">&ldquo;Ordered the Ramzan brownie &amp; stuffed dates platter for an iftar gathering. Every square was rich, fudgy, and gone in ten minutes.&rdquo;</p>
+            <footer class="testimonial-author">
+              <strong>Zainab Tariq</strong>
+              <span>Festive Platter Order</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <p class="testimonial-quote">&ldquo;Our daughter&rsquo;s pink doll cake and the homemade pizza tray arrived right on time—beautiful detailing and genuinely homemade taste.&rdquo;</p>
+            <footer class="testimonial-author">
+              <strong>Mahnoor Raza</strong>
+              <span>Birthday Party</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="section faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <header class="section-header">
+          <h2 class="section-title" id="faq-heading">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Everything you need to know before placing your custom bake request.</p>
+        </header>
+
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary class="faq-question">How far in advance should I book a custom cake?</summary>
+            <p class="faq-answer">We recommend booking at least 2–3 days ahead for single-tier custom cakes and 5–7 days ahead for two-tier Nikah or wedding cakes so fresh flowers and custom toppers can be prepared.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">Which cake flavors and fillings are available?</summary>
+            <p class="faq-answer">Popular flavors include Belgian dark chocolate fudge, classic vanilla bean with strawberry compote, red velvet cream cheese, and coffee caramel.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">Can I customize the theme, colors, or cake message?</summary>
+            <p class="faq-answer">Yes—every cake is customized to your theme, color palette, and exact wording, from doctor graduation cakes and designer handbag themes to calendar birthday cakes.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary class="faq-question">Do you offer both pickup and home delivery?</summary>
+            <p class="faq-answer">Yes, both scheduled kitchen pickup and safe local doorstep delivery are available. Share your area and preferred time slot in the order form below.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Order Inquiry Band -->
+    <section class="section order-section" id="order" aria-labelledby="order-heading">
+      <div class="container">
+        <div class="order-card reveal">
+          <div class="order-intro">
+            <p class="hero-eyebrow">Made Fresh On Request</p>
+            <h2 class="section-title" id="order-heading">Reserve Your Custom Bake</h2>
+            <p class="order-copy">Tell us your occasion, preferred design, and date. We will confirm flavors, weight
+              options, and delivery details. Order should be placed 1 day before. </p>
+          </div>
+
+          <form class="order-form" id="order-form" novalidate>
+            <div class="form-field">
+              <label for="customer-name">Your Name</label>
+              <input id="customer-name" name="name" type="text" placeholder="e.g. Ayesha Khan" required>
+            </div>
+            <div class="form-field">
+              <label for="customer-phone">Phone / WhatsApp</label>
+              <input id="customer-phone" name="phone" type="tel" placeholder="e.g. 0300-1234567" required>
+            </div>
+            <div class="form-field">
+              <label for="cake-choice">Creation / Category</label>
+              <input id="cake-choice" name="creation" type="text"
+                placeholder="e.g. Nikah Floral Tier, Pizza, Brownie Slab" required>
+            </div>
+            <div class="form-field">
+              <label for="event-date">Event Date</label>
+              <input id="event-date" name="date" type="date">
+            </div>
+            <div class="form-field form-field--full">
+              <label for="order-notes">Flavor &amp; Message Notes</label>
+              <input id="order-notes" name="notes" type="text"
+                placeholder="Cake weight, flavor (chocolate fudge / vanilla / red velvet), and wording on cake">
+            </div>
+            <div class="form-submit-row">
+              <button class="btn btn--primary" type="submit">Send Order Request</button>
+              <p class="order-status" id="order-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Landing Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-logo">Sultan Home Bakes.</p>
+          <p class="footer-address">
+            Fresh homemade custom cakes, festive dessert boxes, fudge brownies,pastries &amp; artisan pizzas, cookies,
+            chicken bread baked to order with
+            care.
+          </p>
+        </div>
+
+        <nav class="footer-col" aria-label="Page sections">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#specialties">Specialties</a></li>
+            <li><a href="#creations">Creations</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Ordering info">
+          <h3 class="footer-heading">Ordering</h3>
+          <ul class="footer-links">
+            <li><a href="#order">Book Custom Cake</a></li>
+            <li><a href="#occasions">Event Platters</a></li>
+            <li><a href="#creations">Signature Menu</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col footer-newsletter">
+          <h3 class="footer-heading">Festive Updates</h3>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletter-email">Email Address</label>
+            <input class="newsletter-input" id="newsletter-email" name="email" type="email"
+              placeholder="Enter Your Email Address" required autocomplete="email">
+            <button class="newsletter-submit" type="submit">SUBSCRIBE</button>
+          </form>
+          <p class="newsletter-status" id="newsletter-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sultan Home Bakes. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

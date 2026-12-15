@@ -1,0 +1,49 @@
+/* Progressive Scroll Reveals & Micro-Interactions */
+.reveal {
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 500ms var(--ease-out),
+    transform 500ms var(--ease-out);
+}
+
+.js-enhanced .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.js-enhanced .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Gentle stagger for grid cards */
+.products-grid .reveal:nth-child(2),
+.range-grid .reveal:nth-child(2) {
+  transition-delay: 60ms;
+}
+
+.products-grid .reveal:nth-child(3),
+.range-grid .reveal:nth-child(3) {
+  transition-delay: 120ms;
+}
+
+.products-grid .reveal:nth-child(4) {
+  transition-delay: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js-enhanced .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
